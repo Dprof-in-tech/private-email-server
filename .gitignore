@@ -1,0 +1,31 @@
+# .gitignore for private-email-server
+
+# Environment files with sensitive data
+.env
+mailserver.env
+
+# Docker volumes and data
+docker-data/
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.tar.gz
+*.zip
+backups/
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
